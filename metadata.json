@@ -1,0 +1,12 @@
+{
+  "name": "VóleyStats Pro",
+  "description": "Gestión y estadísticas avanzadas de voleibol en tiempo real, con reportes PDF y funcionamiento offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "partidos-en-vivo",
+    "estadisticas-de-plantilla",
+    "reportes-pdf",
+    "copias-de-seguridad",
+    "pwa-offline"
+  ]
+}
